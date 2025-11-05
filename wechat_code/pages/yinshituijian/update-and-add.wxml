@@ -1,0 +1,75 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+<view class="item-box"    bindtap="uploadshiwutupian">
+    <view   class="item-label">食物图片</view>
+    <image  src="{{shiwutupianPath?shiwutupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+    <view class="item-box">
+        <view class="item-label">食物名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shiwumingcheng==true}}"  placeholder="食物名称" model:value="{{shiwumingcheng}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">食物类型</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shiwuleixing==true}}"  placeholder="食物类型" model:value="{{shiwuleixing}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">口味</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.kouwei==true}}"  placeholder="口味" model:value="{{kouwei}}" />
+    </view>
+
+    <com-edit></com-edit>
+
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

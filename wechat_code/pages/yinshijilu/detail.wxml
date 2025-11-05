@@ -1,0 +1,86 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">记录日期：</view>
+<view class="detail-item-text">{{detailList.jiluriqi}}</view>
+</view>
+    <!-- ${column.loginUser}, reliang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">热量：</view>
+<view class="detail-item-text">{{detailList.reliang}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, danbaizhi,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">蛋白质：</view>
+<view class="detail-item-text">{{detailList.danbaizhi}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, zhifang,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">脂肪：</view>
+<view class="detail-item-text">{{detailList.zhifang}}</view>
+</view>
+
+
+    <!-- ${column.loginUser}, yonghuzhanghao,普-->
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+
+
+
+
+
+
+
+<view class="textarea-box">
+<view class="textarea-label">饮食详情</view>
+<view class="textarea-text">
+    <rich-text nodes="{{detailList.yinshixiangqing}}"></rich-text>
+</view>
+</view>
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+
+    
+
+
+</view>
+
+</view>
+</view>

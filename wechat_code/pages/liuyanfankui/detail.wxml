@@ -1,0 +1,80 @@
+<view class="detail-container">
+<view class="content"   bind:tap="authTap">
+
+
+
+
+
+
+<view class="detail-box">
+
+
+<view class="detail-item-box" >
+<view class="detail-item-label">用户账号：</view>
+<view class="detail-item-text">{{detailList.yonghuzhanghao}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">用户姓名：</view>
+<view class="detail-item-text">{{detailList.yonghuxingming}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">反馈标题：</view>
+<view class="detail-item-text">{{detailList.fankuibiaoti}}</view>
+</view>
+<view class="detail-item-box" >
+<view class="detail-item-label">反馈时间：</view>
+<view class="detail-item-text">{{detailList.addtime}}</view>
+</view>
+
+
+
+
+<view class="detail-item-box">
+<view class="detail-item-label">回复内容</view>
+<view class="detail-item-text">{{detailList.shhf}}</view>
+</view>
+
+
+
+<view class="textarea-box">
+<view class="textarea-label">反馈内容</view>
+<view class="textarea-text">
+    <rich-text nodes="{{detailList.fankuineirong}}"></rich-text>
+</view>
+</view>
+
+
+
+
+
+
+</view>
+
+
+
+
+
+
+
+
+<view class="operate-box">
+
+<button  class="wan"  bind:tap="onSHTap"  >回复</button>
+<com-popup id="bottomFrame" className="reply-popup">
+<view style="padding: 10px;display: flex;flex-direction: column;overflow: hidden;">
+<textarea style="width: 200px;" model:value="{{shhf}}" placeholder="请输入回复内容"></textarea>
+<view style="display: flex;justify-content: space-between;text-align: center;">
+    <button bind:tap="canlreply">取消</button>
+    <button bind:tap="reply">确认</button>
+</view>
+
+</view>
+</com-popup>
+
+    
+
+
+</view>
+
+</view>
+</view>

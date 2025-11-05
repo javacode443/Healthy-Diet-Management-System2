@@ -1,0 +1,57 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+<view class="item-box"    bindtap="uploadshicaitupian">
+    <view   class="item-label">食材图片</view>
+    <image  src="{{shicaitupianPath?shicaitupianPath:imgIcon}}" mode="aspectFill"  class="item-img"></image>
+</view>
+
+    <view class="item-box">
+        <view class="item-label">食材名称</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.shicaimingcheng==true}}"  placeholder="食材名称" model:value="{{shicaimingcheng}}" />
+    </view>
+
+<view class="item-box">
+<view class="item-label" >食材分类</view>
+<picker   class="down-item-picker"     bindchange="shicaifenleiChange" value="{{shicaifenleiIndex}}"  range="{{shicaifenleiList}}">
+    <view class="down-item-picker-text">
+        {{shicaifenleiIndex||shicaifenleiIndex==0?shicaifenleiList[shicaifenleiIndex]:"请选择食材分类"}}
+    </view>
+</picker>
+</view>
+    <com-edit></com-edit>
+
+    <view class="item-box">
+        <view class="item-label">收藏数量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.storeupnum==true}}"  placeholder="收藏数量" model:value="{{storeupnum}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

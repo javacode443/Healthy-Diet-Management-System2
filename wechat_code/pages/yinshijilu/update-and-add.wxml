@@ -1,0 +1,91 @@
+
+<view class="update-container">
+ <view class="content">
+     <view class="form-box">
+    <view class="item-box">
+        <view class="item-label">记录日期</view>
+        <picker   class="down-item-picker"    mode="date" value="{{jiluriqi}}"  bindchange="jiluriqiChange" >
+            <view class="down-item-picker-text">  {{jiluriqi}}</view>
+        </picker>
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">热量</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.reliang==true}}"  placeholder="热量" model:value="{{reliang}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">蛋白质</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.danbaizhi==true}}"  placeholder="蛋白质" model:value="{{danbaizhi}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">脂肪</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.zhifang==true}}"  placeholder="脂肪" model:value="{{zhifang}}" />
+    </view>
+
+    <com-edit></com-edit>
+
+    <view class="item-box">
+        <view class="item-label">用户账号</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuzhanghao==true}}"  placeholder="用户账号" model:value="{{yonghuzhanghao}}" />
+    </view>
+
+
+    <view class="item-box">
+        <view class="item-label">用户姓名</view>
+        <input  class="item-input"
+
+
+
+
+
+
+                type="text"  disabled="{{ro.yonghuxingming==true}}"  placeholder="用户姓名" model:value="{{yonghuxingming}}" />
+    </view>
+
+     </view>
+
+
+     <view class="btn-box">
+
+
+
+  <button     class="submit-btn" bindtap="submit">提交</button>
+     </view>
+
+
+    </view>
+
+</view>

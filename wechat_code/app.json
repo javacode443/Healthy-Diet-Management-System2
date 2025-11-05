@@ -1,0 +1,110 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/login/login",
+    "pages/forget/forget",
+  "pages/yonghu/register",
+
+    "pages/pay-confirm/pay-confirm",
+    "pages/user-info/user-info",
+    "pages/reply/reply",
+    "component/dateTimePicker/dateTime",
+    "component/com-date/com-date",
+    "component/com-editor/com-editor",
+    "component/comment-item/comment-item",
+    "component/com-popup/com-popup",
+    "component/com-video/com-video",
+    "component/com-manySel/com-manySel",
+    "component/tree-menu/tree-menu",
+    "pages/shop-orders/logistics",
+  "pages/forum/forum-add-or-update",
+  "pages/forum/forum-my",
+  "pages/forum/forum-list",
+  "pages/forum/forum-detail",
+  "pages/forum/forum-index",
+   "pages/yonghu/detail",
+    "pages/yonghu/update-and-add",
+    "pages/yonghu/list",
+   "pages/shicaifenlei/detail",
+    "pages/shicaifenlei/update-and-add",
+    "pages/shicaifenlei/list",
+   "pages/shicaixinxi/detail",
+    "pages/shicaixinxi/update-and-add",
+    "pages/shicaixinxi/list",
+  "pages/storeup/list",
+   "pages/yinshijilu/detail",
+    "pages/yinshijilu/update-and-add",
+    "pages/yinshijilu/list",
+   "pages/yinshituijian/detail",
+    "pages/yinshituijian/update-and-add",
+    "pages/yinshituijian/list",
+   "pages/liuyanfankui/detail",
+    "pages/liuyanfankui/update-and-add",
+    "pages/liuyanfankui/list",
+   "pages/discussshicaixinxi/detail",
+    "pages/discussshicaixinxi/update-and-add",
+    "pages/discussshicaixinxi/list",
+   "pages/discussyinshituijian/detail",
+    "pages/discussyinshituijian/update-and-add",
+    "pages/discussyinshituijian/list",
+    "pages/addcomment/addcomment",
+    "pages/center/center"
+  ],
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的"
+    }
+  },
+  "requiredPrivateInfos": [ "getLocation" ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "Weixin",
+    "navigationBarTextStyle": "black"
+  },
+
+  "tabBar": {
+    "selectedColor": "#33a3dc",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "iconPath": "/static/index.png",
+        "selectedIconPath": "/static/index1.png",
+        "text": "首页"
+      },
+
+
+
+{
+  "pagePath": "pages/forum/forum-list",
+  "iconPath": "static/tabs/3/forum.png",
+  "selectedIconPath": "static/tabs/3/forum_act.png",
+  "text": "互动交流"
+},
+
+
+  {
+  "pagePath": "pages/shicaixinxi/list",
+    "iconPath": "/static/tabs/3/icon1.png",
+    "selectedIconPath": "/static/tabs/3/icon1_act.png",
+      "text": "食材信息"
+  },
+
+
+
+
+
+
+
+
+      {
+        "pagePath": "pages/center/center",
+        "iconPath": "static/tabs/3/mine.png",
+        "selectedIconPath": "static/tabs/3/mine1.png",
+        "text": "我的"
+      }
+
+    ]
+  },
+  "sitemapLocation": "sitemap.json"
+}
